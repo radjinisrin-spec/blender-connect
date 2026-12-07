@@ -1,0 +1,7 @@
+{
+  "name": "blender-connect",
+  "version": "1.0.0",
+  "description": "Guide pas à pas pour connecter Claude à Blender : diagnostic, installation automatique de l'extension MCP officielle de Blender Lab, puis test de la connexion sur la scène ouverte.",
+  "author": { "name": "NIS" },
+  "keywords": ["blender", "3d", "architecture", "rendu", "mcp"]
+}

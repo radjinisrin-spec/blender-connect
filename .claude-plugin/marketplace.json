@@ -1,0 +1,12 @@
+{
+  "name": "blender-connect",
+  "description": "Connecter Claude à Blender pas à pas",
+  "owner": { "name": "NIS" },
+  "plugins": [
+    {
+      "name": "blender-connect",
+      "source": "./plugins/blender-connect",
+      "description": "Guide pas à pas pour connecter Claude à Blender 5.1 ou plus récent avec le connecteur et l'extension MCP officiels de Blender Lab, même sans connaissances techniques."
+    }
+  ]
+}
